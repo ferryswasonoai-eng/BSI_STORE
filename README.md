@@ -30,3 +30,5 @@ Each commit pushed to `main` will trigger a production deployment when the Cloud
 ## Public portfolio data note
 
 Dashboard and mobile-app preview images have been sanitized to mask operational metrics, project/vendor identifiers, personal information and transaction figures before public hosting.
+
+Live site: https://bsi-store.pages.dev/
